@@ -1,7 +1,6 @@
-Contribution from the second account: Ines123-oss.
+# X-O
 
+the consept is ez 
+get three x or three o on the same column , row or diagonal to win 
 
-
-
-
-This project is maintained by Ines.
+Contribution from Ines123-oss.
